@@ -1,0 +1,45 @@
+# 美股-强势股票观察池 · 2026-12-04（开盘前版）
+# 表A：策略池(2026-12-04 A_us status ready, row_count 30, 候选563只, 窗口自2026-11-06)去重→按10日>5日>3日>当日>0筛选→30只
+# 表B：复盘报告(2026-12-04,44/44样本,37只去重, B_us status ready)去重→按10日>5日>3日>当日>0筛选→8只
+# 排序：各表内按10日涨幅从高到低；价格为12-04收盘（程序库，已与雅虎逐只核对）
+# 用法：下载此txt→打开tradekit网页→数据浏览页点"追加"→选文件，即调入系统看K线分析
+# ── 策略池来源 ──
+NCNA
+TOPS
+TTEC
+YDES
+REPL
+MNOV
+MSLE
+KRSA
+MRNA
+PAYS
+SPRO
+BGS
+RGC
+SGHT
+SN
+BRCB
+GCT
+ICCC
+CMBT
+ASUR
+UG
+IBEX
+MGNI
+INFU
+GATX
+HWBK
+MANH
+GRAL
+PAG
+BLZR
+# ── 复盘报告来源 ──
+GOVX
+EHGO
+BORR
+HSLV
+NVX
+PDS
+USLM
+AQN
