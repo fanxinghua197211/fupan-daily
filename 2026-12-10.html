@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3JM18N2HPF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-3JM18N2HPF');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A股复盘日记 · 2026-12-10</title>
+<link rel="stylesheet" href="style.css">
+<style>.up{color:#b91c1c;font-weight:bold}.down{color:#166534}</style>
+</head>
+<body>
+<nav><a href="index.html">← 返回复盘日记</a></nav>
+<header>
+<h1>A股复盘日记 · 2026-12-10</h1>
+<p class="meta">2026-12-10（周四）· A股第三十一期 · 数据来源：自研 TradeKit 程序复盘（只读复算 A/B 表）+ 程序库内表复算 + 公开收评补充</p>
+<p class="meta">数据口径：本文市场数据按 TradeKit 统计口径计算（股票池范围、涨跌停定义等可能与公开行情软件不同）。</p>
+<p class="meta">注：当日链 cn_daily_2026-12-10 下载阶段在板块历史处停滞较久（22:00 UTC 启动，板块历史下载 50/697 后长时间无进展，22:38 UTC 数据覆盖检查完成 4967/4967）；截至发稿时 validate/四池/indicators/overview/表阶段均未开始，A/B 官方表未生成（stock_tables A/B 均返回 not_ready：Data coverage has not been computed for this session）。本期改用只读复算：直接调用程序复盘模块 build_review('cn', '2026-12-10')（只读计算，不下载、不写库），五项自检 3 项通过（市场温度、板块持续性未通过），status partial（53 条 issues，多为板块成分行情缺失）；价格数据已入库（stock_daily 12-10 共 4966 只、有效 4541 只，425 只缺当日行情）。A 表 10 只，候选 129 只（窗口 2026-11-13→2026-12-10，四池 12-10 当日行数均为 0——池库最新日期 2026-12-09，缺 12-10 当日新信号）；B 表 2 只，复算报告样本 44 条、去重 26 只。表 A/B 数值已用程序库收盘价逐只验算通过 10日涨幅 &gt; 5日涨幅 &gt; 3日涨幅 &gt; 当日涨幅 &gt; 0（11 只去重后全部 PASS）。主要指数与涨跌停数以公开收评补充并注明来源；概念板块当日数据缺失（概念板 0/569 有数据），未列入本期二问；行业板块仅 50/128 有数据，板块温度判断需打折。</p>
+<p class="meta">复盘日记 · 数据展示，不构成投资建议</p>
+</header>
+
+<div class="disclaimer">
+<strong>声明：</strong>本篇只摆数据与结论，<strong>仅做数据记录，不构成投资建议</strong>。
+</div>
+
+<h2>一问：今天市场能不能玩？</h2>
+<ul>
+<li>上涨 <strong>3817</strong> 只，下跌 <strong>630</strong> 只，平盘 94 只，涨跌比 <strong>6.06:1</strong>（84.06% 的股票上涨，有效 4541 只）</li>
+<li>涨超 5% 的有 205 只</li>
+<li>趋势位置：83.59% 的股票站在 MA5 上方（4074/4874），22.99% 站在 MA50 上方（1044/4541）</li>
+<li>主要指数（公开资料补充，非程序库数字）：据金融投资报/新浪财经 2026-12-10 报道，上证综指上涨 0.49%、收于 3652.71 点，深证成指上涨 1.20%、收于 10795.10 点，创业板指上涨 1.52%、收于 2339.31 点，科创 50 上涨 0.44%、收于 1387.14 点，沪深 300 上涨 0.53%、收于 4016.95 点；沪深北三市成交约 1.68 万亿元，较前一交易日放量约 2455 亿元（+17.29%）</li>
+<li>涨跌停数：程序库未提供；据看盘宝统计，涨停 61 只、跌停 1 只（另一统计 Agu 为涨停 59 只、跌停 2 只，口径不同）；最高连板 4 板（西安饮食、会稽山）</li>
+</ul>
+<div class="conclusion"><strong>结论：上涨面从 12-09 的 18.17% 回升到 84.06%，涨跌比 6.06:1；涨超 5% 的 205 只；83.59% 站在 MA5 上方、22.99% 站在 MA50 上方，短期位置大幅回升、中期位置仍弱；指数全线收红、创业板领涨 +1.52%，科创 50 盘中一度涨超 6% 后回落至 +0.44%；成交放量至 1.68 万亿，涨停 61 只、跌停仅 1 只，是一次放量普涨修复。但需注意两点：中期位置仍弱（仅 22.99% 站在 MA50 上方）、科技方向午后冲高回落明显（科创 50 涨幅从盘中 6% 以上收窄至 +0.44%）。<br>参与判断：当前市场环境适合积极参与。</strong></div>
+
+<h2>二问：今天市场热度集中在哪里？</h2>
+<p>看多周期（10日、5日、3日、今日涨幅；以下行业排名仅限当日有数据的 50 个行业板块）：</p>
+<ul>
+<li><strong>行业端</strong>：<strong>旅游及景区</strong> +6.11%（3 日 +11.02%、5 日 +9.25%、10 日 +14.91%）——当日行业第一，内部 21 涨 0 跌；<strong>酒店餐饮</strong> +4.54%（3 日 +10.71%、5 日 +10.60%、10 日 +17.99%）——内部 8 涨 0 跌；<strong>房地产服务</strong> +2.98%（3 日 +4.79%、5 日 +2.42%、10 日 +12.53%）——内部 12 涨 0 跌；多周期最强仍是<strong>软件开发</strong>（10 日 +19.91%，当日 +1.67%）、<strong>计算机设备</strong>（10 日 +19.61%，当日 +1.41%）、<strong>酒店餐饮</strong>（10 日 +17.99%）；<strong>白色家电</strong>（5 日 +6.53%、10 日 +7.82%，当日 +0.82%）、<strong>贵金属</strong>（3 日 +7.06%、当日 +1.35%）多周期仍强、当日温和；垫底的是<strong>航运港口</strong> +0.35%（内部 17 涨 12 跌）、<strong>银行Ⅱ</strong> +0.35%（10 日 -1.61%，内部 26 涨 11 跌）、<strong>燃气Ⅱ</strong> +0.45%（内部 16 涨 7 跌）——当日有数据的 50 个行业 1 日涨幅全为正；5 日垫底的是<strong>电池</strong> -4.58%、<strong>玻璃玻纤</strong> -4.52%、<strong>通信设备</strong> -4.32%。</li>
+<li><strong>概念端</strong>：当日数据缺失（概念板块 0/569 有 12-10 行），未列入本期二问。</li>
+<li><strong>公开收评补充</strong>（非程序库数字）：据同花顺/10jqka 2026-12-10 报道，旅游、酒店餐饮、商业连锁、日用化工等板块涨幅靠前；石油、云服务、航运港口、电信服务等为数不多的板块逆势回调；半导体设备上午领涨、北方华创一度封板，午后科技回吐，科创 50 涨幅从盘中 6% 以上收窄至 0.44%；免税与海南自贸港走强（珠免集团涨停、中国中免 +5.93%）；涨停题材前列为芯片 10 只、旅游 7 只、量子科技 6 只。</li>
+</ul>
+<div class="conclusion"><strong>结论：当日领涨的行业是旅游及景区、酒店餐饮、房地产服务，内部全部上涨；多周期最强仍是软件开发、计算机设备，但当日涨幅温和；概念端数据缺失、未列入；公开口径的领涨是旅游酒店、商业连锁、日用化工与免税海南，领跌是石油、云服务、航运港口。注：行业板块仅 50/128 有数据、概念板块无数据，板块温度判断需打折；板块数据取自 build_review 只读复算。</strong></div>
+
+<h2>三问：行情是板块扩散，还是少数个股抱团？</h2>
+<ul>
+<li><strong>旅游及景区</strong>：100% 上涨（21 涨 0 跌，有效 21/26 只）——扩散充分</li>
+<li><strong>酒店餐饮</strong>：100% 上涨（8 涨 0 跌，有效 8/9 只）——扩散充分</li>
+<li><strong>房地产服务</strong>：100% 上涨（12 涨 0 跌，有效 12/15 只）——扩散充分</li>
+<li><strong>贵金属</strong>：76.9% 上涨（10 涨 3 跌，有效 13/13 只）——扩散充分</li>
+<li><strong>白色家电</strong>：80.0% 上涨（8 涨 2 跌，有效 10/10 只）——扩散充分</li>
+<li><strong>软件开发</strong>：82.4% 上涨（98 涨 21 跌，有效 119/134 只）——扩散充分</li>
+<li><strong>计算机设备</strong>：79.2% 上涨（57 涨 14 跌，有效 72/89 只）——扩散充分</li>
+<li>全市场 84.06% 上涨——高于 7 成门槛</li>
+</ul>
+<div class="conclusion"><strong>结论：全市场 84.06% 上涨，高于 7 成门槛——是板块扩散日，不是少数个股抱团日；程序扩散模块覆盖的 7 个板块内部上涨比例全部在 7 成以上，旅游酒店等消费方向内部 100% 上涨；昨日仅 18.17% 上涨的普跌后，今日资金全面回流。</strong></div>
+
+<h2>四问：有哪些股票值得进一步研究？</h2>
+<p><strong>强势股票观察池</strong>（只记录符合强势趋势条件、值得继续观察的股票，不推荐）。<br>
+筛选标准（强势趋势条件）：当日涨幅 &gt; 0，且 10日涨幅 &gt; 5日涨幅 &gt; 3日涨幅 &gt; 当日涨幅。<br>
+来源（双来源，各做一张表，不合并去重）：①四策略池来源（截至 12-09 的池内信号，缺 12-10 当日新信号）；②程序复盘报告明细来源。本期表A 10 只、表B 2 只，合计 12 只；其中西安饮食同时在两表出现，去重 11 只。</p>
+
+<h3>表A · 策略池来源（10 只）</h3>
+<table>
+<tr><th>序号</th><th>代码</th><th>名称</th><th>收盘</th><th>当日</th><th>3日</th><th>5日</th><th>10日</th><th>距MA5</th><th>距MA50</th></tr>
+<tr><td>1</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A000721">SZ000721</a></td><td>西安饮食</td><td>8.31</td><td>+10.07%</td><td>+33.17%</td><td>+34.25%</td><td>+58.29%</td><td>+19.98%</td><td>+38.57%</td></tr>
+<tr><td>2</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A003013">SZ003013</a></td><td>地铁设计</td><td>20.55</td><td>+6.37%</td><td>+10.37%</td><td>+10.54%</td><td>+28.12%</td><td>+6.06%</td><td>+23.95%</td></tr>
+<tr><td>3</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A002578">SZ002578</a></td><td>闽发铝业</td><td>4.70</td><td>+2.17%</td><td>+3.52%</td><td>+16.63%</td><td>+20.82%</td><td>+3.02%</td><td>+11.96%</td></tr>
+<tr><td>4</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A001201">SZ001201</a></td><td>东瑞股份</td><td>20.26</td><td>+7.03%</td><td>+8.92%</td><td>+11.44%</td><td>+19.39%</td><td>+6.92%</td><td>+24.05%</td></tr>
+<tr><td>5</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A000568">SZ000568</a></td><td>泸州老窖</td><td>92.35</td><td>+4.65%</td><td>+4.82%</td><td>+12.21%</td><td>+18.38%</td><td>+4.62%</td><td>+19.88%</td></tr>
+<tr><td>6</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A002867">SZ002867</a></td><td>周大生</td><td>12.43</td><td>+4.10%</td><td>+5.43%</td><td>+11.58%</td><td>+15.09%</td><td>+4.24%</td><td>+13.99%</td></tr>
+<tr><td>7</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A600754">SH600754</a></td><td>锦江酒店</td><td>23.32</td><td>+4.20%</td><td>+4.53%</td><td>+8.67%</td><td>+11.58%</td><td>+3.89%</td><td>+17.29%</td></tr>
+<tr><td>8</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A688617">SH688617</a></td><td>惠泰医疗</td><td>307.87</td><td>+2.62%</td><td>+3.52%</td><td>+7.67%</td><td>+11.33%</td><td>+2.87%</td><td>+12.74%</td></tr>
+<tr><td>9</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A000895">SZ000895</a></td><td>双汇发展</td><td>27.59</td><td>+2.03%</td><td>+2.45%</td><td>+3.49%</td><td>+9.40%</td><td>+2.23%</td><td>+11.30%</td></tr>
+<tr><td>10</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A000538">SZ000538</a></td><td>云南白药</td><td>57.87</td><td>+0.66%</td><td>+0.89%</td><td>+4.72%</td><td>+5.03%</td><td>+0.97%</td><td>+6.78%</td></tr>
+</table>
+<p>点击股票代码可在 TradingView 查看K线走势（外部免费看盘）。</p>
+<p><span class="meta">注：本期 A 表为只读复算（官方表 not_ready），10 只，候选 129 只（窗口 2026-11-13→2026-12-10）；四池当日行数均为 0（池库最新日期 2026-12-09：主升浪突破、N 型反转、动量截至 12-09，强势回调自 07-17 后无新信号）。</span></p>
+
+<hr>
+
+<h3>表B · 复盘报告来源（2 只）</h3>
+<table>
+<tr><th>序号</th><th>代码</th><th>名称</th><th>收盘</th><th>当日</th><th>3日</th><th>5日</th><th>10日</th><th>距MA5</th><th>距MA50</th></tr>
+<tr><td>1</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A000721">SZ000721</a></td><td>西安饮食</td><td>8.31</td><td>+10.07%</td><td>+33.17%</td><td>+34.25%</td><td>+58.29%</td><td>+19.98%</td><td>+38.57%</td></tr>
+<tr><td>2</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A600983">SH600983</a></td><td>惠而浦</td><td>10.11</td><td>+10.01%</td><td>+10.61%</td><td>+20.93%</td><td>+25.28%</td><td>+9.49%</td><td>+26.15%</td></tr>
+</table>
+<p>点击股票代码可在 TradingView 查看K线走势（外部免费看盘）。</p>
+<p><strong>原因浅析不是因果证明，只是公开信息层面的可能催化。</strong>以下原因多为概念/事件级催化，粒度细于二问的大板块分析，多归属于二问中的强势方向；个股事件（如公告）则独立于板块。</p>
+<table>
+<tr><th>序号</th><th>股票</th><th>上涨原因</th><th>消息层级</th></tr>
+<tr><td>1</td><td>西安饮食（SZ000721）</td><td>旅游及酒店板块领涨龙头，4 连板（7 天 5 板），09:31 封板（据看盘宝）；公司 12-09 晚发异常波动公告（7–9 日涨幅偏离累计超 20%，经营正常、市净率 39.25 倍远高于行业 1.70 倍，提示风险）；12-03 公告拟转让两家全资子公司股权（关联交易，对价约 5648 万元）</td><td>板块+政策（推测）</td></tr>
+<tr><td>2</td><td>地铁设计（SZ003013）</td><td>无明确公开消息（未检索到 12-10 当日个股相关报道）；盘中最高 21.00 元</td><td>无公开消息</td></tr>
+<tr><td>3</td><td>闽发铝业（SZ002578）</td><td>无明确公开消息（未检索到 12-10 当日个股相关报道；仅有第三方异动测算页面，无实质消息）</td><td>无公开消息</td></tr>
+<tr><td>4</td><td>东瑞股份（SZ001201）</td><td>无明确公开消息（未检索到 12-10 当日个股相关报道）</td><td>无公开消息</td></tr>
+<tr><td>5</td><td>泸州老窖（SZ000568）</td><td>无明确公开消息（未检索到 12-10 当日个股相关报道）；白酒股走强（会稽山 4 连板、舍得酒业与酒鬼酒首板，据看盘宝）</td><td>无公开消息</td></tr>
+<tr><td>6</td><td>周大生（SZ002867）</td><td>无明确公开消息（未检索到 12-10 当日个股相关报道）；贵金属板块 3 日 +7.06%（程序口径，50 板中有数据）</td><td>无公开消息</td></tr>
+<tr><td>7</td><td>锦江酒店（SH600754）</td><td>酒店餐饮板块领涨（+4.54%，内部 8 涨 0 跌）；旅游及酒店板块上午一度领涨（据同花顺）</td><td>板块+政策（推测）</td></tr>
+<tr><td>8</td><td>惠泰医疗（SH688617）</td><td>无明确公开消息（未检索到 12-10 当日个股相关报道）</td><td>无公开消息</td></tr>
+<tr><td>9</td><td>双汇发展（SZ000895）</td><td>无明确公开消息（未检索到 12-10 当日个股相关报道）</td><td>无公开消息</td></tr>
+<tr><td>10</td><td>云南白药（SZ000538）</td><td>无明确公开消息（未检索到 12-10 当日个股相关报道）</td><td>无公开消息</td></tr>
+<tr><td>11</td><td>惠而浦（SH600983）</td><td>白色家电，4 天 2 板，13:05 封涨停（+10.01%，成交 1.45 亿，据看盘宝）；白色家电板块 5 日 +6.53%（程序口径）</td><td>板块+政策（推测）</td></tr>
+</table>
+<p>说明：上涨原因来源于公开新闻报道整理（以收盘后可查到的为准，个股公告按披露时间注明），仅供参考；“无明确公开消息”指未检索到相关报道。11 只收盘价/当日涨幅均与程序库一致（泸州老窖、云南白药、双汇发展、地铁设计、惠而浦另与 Finnhub 公开行情交叉核对一致），并已用程序库收盘价逐只验算通过 10日涨幅 &gt; 5日涨幅 &gt; 3日涨幅 &gt; 当日涨幅 &gt; 0（11 只去重后全部 PASS）。</p>
+
+<ul>
+<li>排序规则：每表内部按 10日涨幅从高到低排序。</li>
+<li>距MA5/距MA50 为收盘价相对均线的百分比距离，正数表示在均线上方。</li>
+<li>以上为程序按固定规则筛选的数据记录，只记录、不推荐，<strong>仅做数据记录，不构成投资建议</strong>。</li>
+</ul>
+
+
+
+<h2>历史验证</h2>
+<h3>五日前回看</h3>
+<p>严格按“5 个交易日前”回看：2026-12-10 的 5 个交易日前是 2026-12-03（12-03 → 12-04 → 12-07 → 12-08 → 12-09 → 12-10）。<br>
+<span class="meta">2026-12-03 观察池 9 只（去重；策略池 5 只，复盘报告来源 4 只）；T+0=入选日（12-03），T+1=买入基准日（12-04，以开盘价买入），T+2 至 T+5 为持有期。涨跌幅以 T+1 开盘为基准。</span></p>
+<p><strong>机会统计</strong>：+5%机会 6 只（66.7%） / +10%机会 3 只（33.3%） / +15%机会 1 只（11.1%） / T+5收盘亏损 5 只（55.6%）。口径：盘中最高价触及即算机会；占比=只数/有效总只数（9 只）。分来源：策略池来源 5 只——+5%机会 3 只（60.0%）、+10%机会 2 只（40.0%）、+15%机会 0 只、T+5收盘亏损 3 只（60.0%）；复盘报告来源 4 只——+5%机会 3 只（75.0%）、+10%机会 1 只（25.0%）、+15%机会 1 只（25.0%）、T+5收盘亏损 2 只（50.0%）。</p>
+<div class="table-wrap"><table>
+<tr><th>序号</th><th>代码</th><th>名称</th><th>T+5涨跌</th><th>5日内最高价</th><th>最高日</th><th>至最高涨跌幅</th><th>冲高回落</th></tr>
+<tr><td>1</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A301190" target="_blank" rel="noopener">SZ301190</a></td><td>善水科技</td><td class="down">-22.63%</td><td>34.40</td><td>T+1</td><td class="up">+2.29%</td><td>冲高回落</td></tr>
+<tr><td>2</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A603528" target="_blank" rel="noopener">SH603528</a></td><td>多伦科技</td><td class="down">-3.24%</td><td>6.82</td><td>T+1</td><td class="up">+0.44%</td><td></td></tr>
+<tr><td>3</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A002638" target="_blank" rel="noopener">SZ002638</a></td><td>勤上股份</td><td class="down">-4.17%</td><td>4.85</td><td>T+2</td><td class="up">+6.36%</td><td>冲高回落</td></tr>
+<tr><td>4</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A688169" target="_blank" rel="noopener">SH688169</a></td><td>石头科技</td><td class="up">+10.38%</td><td>166.60</td><td>T+5</td><td class="up">+12.49%</td><td></td></tr>
+<tr><td>5</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A600809" target="_blank" rel="noopener">SH600809</a></td><td>山西汾酒</td><td class="up">+9.78%</td><td>160.00</td><td>T+2</td><td class="up">+13.84%</td><td></td></tr>
+<tr><td>6</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A002642" target="_blank" rel="noopener">SZ002642</a></td><td>荣联科技</td><td class="up">+9.45%</td><td>14.01</td><td>T+5</td><td class="up">+9.45%</td><td></td></tr>
+<tr><td>7</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A000158" target="_blank" rel="noopener">SZ000158</a></td><td>常山北明</td><td class="up">+8.92%</td><td>26.96</td><td>T+5</td><td class="up">+15.61%</td><td>冲高回落</td></tr>
+<tr><td>8</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A000525" target="_blank" rel="noopener">SZ000525</a></td><td>红太阳</td><td class="down">-3.62%</td><td>6.10</td><td>T+4</td><td class="up">+5.17%</td><td>冲高回落</td></tr>
+<tr><td>9</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A301251" target="_blank" rel="noopener">SZ301251</a></td><td>威尔高</td><td class="down">-13.22%</td><td>59.57</td><td>T+1</td><td class="up">+2.71%</td><td>冲高回落</td></tr>
+</table></div>
+<p><span class="meta">冲高回落提示：至最高涨跌幅比 T+5 涨跌高出 5 个百分点以上。善水科技：至最高 +2.29%、T+5 收盘 -22.63%，相差 24.92 个百分点；勤上股份：至最高 +6.36%、T+5 收盘 -4.17%，相差 10.53 个百分点；常山北明：至最高 +15.61%、T+5 收盘 +8.92%，相差 6.69 个百分点；红太阳：至最高 +5.17%、T+5 收盘 -3.62%，相差 8.79 个百分点；威尔高：至最高 +2.71%、T+5 收盘 -13.22%，相差 15.93 个百分点。未回落：石头科技 T+5 收盘 +10.38%、至最高 +12.49%，相差 2.11 个百分点；山西汾酒 T+5 收盘 +9.78%、至最高 +13.84%，相差 4.06 个百分点；荣联科技 T+5 收盘即 5 日内最高（+9.45%）；多伦科技 T+5 收盘 -3.24%、至最高 +0.44%，相差 3.68 个百分点。月度累计（按 T+5 完成月份，截至本批；按 12-09 期公布值续算）：2026-12 月 A 来源累计 13 只，T+5 上涨 6 只、平均涨幅 -1.15%（本批 A 5 只平均 -1.97%）；B 来源累计 22 只，T+5 上涨 10 只、平均涨幅 -1.74%（本批 B 4 只平均 +0.38%）。11 月累计封存：A 来源 8 只、平均涨幅 +1.71%，B 来源 12 只、平均涨幅 +6.75%（见 11-30 期）。</span></p>
+<h3>本期记录</h3>
+<p>本期 12 只新入池（表A 10 只、表B 2 只，其中西安饮食同时在两表出现）。往期记录不删除，空缺如实留存。</p>
+
+<hr>
+<p class="meta">复盘四问：能不能玩、热度在哪里、扩散还是抱团、哪些股票值得进一步研究；外加独立的历史验证模块（回头看）。数据展示，不构成投资建议。</p>
+<nav><a href="index.html">← 返回复盘日记</a></nav>
+</body>
+</html>
