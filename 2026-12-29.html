@@ -19,9 +19,9 @@
 <nav><a href="index.html">← 返回复盘日记</a></nav>
 <header>
 <h1>A股复盘日记 · 2026-12-29</h1>
-<p class="meta">2026-12-29（周二）· A股第四十四期 · 数据来源：公开收评与公开行情统计（本期程序数据缺失，见下注）</p>
-<p class="meta">数据口径：本文市场数据按 TradeKit 统计口径计算（股票池范围、涨跌停定义等可能与公开行情软件不同）。本期 TradeKit 当日数据缺失，以下数字为公开口径，与往期程序口径不完全可比。</p>
-<p class="meta">注：本期 A/B 官方表均缺失。已按规则调用生成程序补表，表A、表B 均返回 not_ready（Data coverage has not been computed for this session）；程序库当日行情尚未入库（库内最新为 2026-12-28），服务器当日数据链日志显示交易日历覆盖缺失/过期（Exchange calendar missing coverage or expired），当日链路未完成且不再重试。一问/二问/三问改用公开收评与公开行情统计补充并注明来源；趋势位置（MA5/MA50 上方比例）程序库无当日数据、本期缺失，不作判断依据。四问观察池本期无表可筛、记为缺失（不是筛后为空）。</p>
+<p class="meta">2026-12-29（周二）· A股第四十四期 · 数据来源：TradeKit A/B 表（观察池）+ 公开收评与公开行情统计（一至三问）</p>
+<p class="meta">数据口径：本文市场数据按 TradeKit 统计口径计算（股票池范围、涨跌停定义等可能与公开行情软件不同）。一至三问数字为公开口径，四问观察池为 TradeKit A/B 表程序口径。</p>
+<p class="meta">注：本期初版发布时 A/B 表因交易日历覆盖过期未生成、观察池记为缺失；数据补齐后本版重做，表A 2 只、表B 7 只，合计 9 只。一至三问仍为公开口径。</p>
 <p class="meta">复盘日记 · 数据展示，不构成投资建议</p>
 </header>
 
@@ -69,7 +69,26 @@
 <h2>四问：有哪些股票值得进一步研究？</h2>
 <p><strong>强势股票观察池</strong>（只记录符合强势趋势条件、值得继续观察的股票，不推荐）。<br>
 筛选标准（强势趋势条件）：当日涨幅 &gt; 0，且 10日涨幅 &gt; 5日涨幅 &gt; 3日涨幅 &gt; 当日涨幅。</p>
-<p><strong>本期表A、表B 均缺失，观察池记为缺失（0 只入池，不是筛后为空）。</strong>已按规则调用生成程序补表，两表均返回 not_ready：当日数据覆盖尚未计算（程序库无 2026-12-29 行情，服务器当日数据链因交易日历覆盖缺失/过期未完成）。无表可筛，本期不以公开涨幅榜替代筛选、不硬凑观察池；数据补齐后是否补记，待后续期说明。</p>
+<p>来源（双来源，各做一张表，不合并去重）：①四策略池来源；②程序复盘报告明细来源。本期表A 2 只、表B 7 只，合计 9 只，无重合。每表内部按 10 日涨幅从高到低。</p>
+<h3>表A · 策略池来源（2 只）</h3>
+<table>
+<tr><th>序号</th><th>代码</th><th>名称</th><th>收盘</th><th>当日</th><th>3日</th><th>5日</th><th>10日</th><th>距MA5</th><th>距MA50</th></tr>
+<tr><td>1</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A000888">SZ000888</a></td><td>峨眉山A</td><td>23.38</td><td>+10.02%</td><td>+26.65%</td><td>+35.46%</td><td>+46.86%</td><td>+15.59%</td><td>+93.71%</td></tr>
+<tr><td>2</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A601166">SH601166</a></td><td>兴业银行</td><td>20.14</td><td>+0.65%</td><td>+1.87%</td><td>+2.23%</td><td>+4.30%</td><td>+0.94%</td><td>+2.70%</td></tr>
+</table>
+<hr>
+<h3>表B · 复盘报告来源（7 只）</h3>
+<table>
+<tr><th>序号</th><th>代码</th><th>名称</th><th>收盘</th><th>当日</th><th>3日</th><th>5日</th><th>10日</th><th>距MA5</th><th>距MA50</th></tr>
+<tr><td>1</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A002212">SZ002212</a></td><td>天融信</td><td>10.25</td><td>+9.98%</td><td>+33.12%</td><td>+46.64%</td><td>+61.67%</td><td>+19.91%</td><td>+60.18%</td></tr>
+<tr><td>2</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A000795">SZ000795</a></td><td>英洛华</td><td>11.69</td><td>+9.97%</td><td>+10.08%</td><td>+27.48%</td><td>+46.68%</td><td>+7.25%</td><td>+39.23%</td></tr>
+<tr><td>3</td><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A300386">SZ300386</a></td><td>飞天诚信</td><td>16.08</td><td>+14.78%</td><td>+17.89%</td><td>+22.56%</td><td>+27.22%</td><td>+13.90%</td><td>+40.02%</td></tr>
+<tr><td>4</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A600000">SH600000</a></td><td>浦发银行</td><td>11.37</td><td>+2.43%</td><td>+5.18%</td><td>+6.86%</td><td>+10.17%</td><td>+3.29%</td><td>+9.79%</td></tr>
+<tr><td>5</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A601872">SH601872</a></td><td>招商轮船</td><td>15.95</td><td>+1.92%</td><td>+3.24%</td><td>+4.66%</td><td>+9.77%</td><td>+2.72%</td><td>+0.01%</td></tr>
+<tr><td>6</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A601077">SH601077</a></td><td>渝农商行</td><td>7.39</td><td>+2.78%</td><td>+3.50%</td><td>+4.97%</td><td>+5.72%</td><td>+2.64%</td><td>+3.35%</td></tr>
+<tr><td>7</td><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A601318">SH601318</a></td><td>中国平安</td><td>55.33</td><td>+0.42%</td><td>+1.90%</td><td>+1.97%</td><td>+3.61%</td><td>+0.76%</td><td>+2.08%</td></tr>
+</table>
+<p class="meta">点击股票代码可在 TradingView 查看K线走势（外部免费看盘）。上涨原因浅析：本期为数据补齐后重做版，未逐只核查公开消息，统一记无明确公开消息，不硬编。</p>
 <ul>
 <li>以上为数据记录，只记录、不推荐，<strong>仅做数据记录，不构成投资建议</strong>。</li>
 </ul>
@@ -78,9 +97,23 @@
 <h3>五日前回看</h3>
 <p>严格按“5 个交易日前”回看：2026-12-29 的 5 个交易日前是 2026-12-22（12-22 → 12-23 → 12-24 → 12-25 → 12-28 → 12-29）。<br>
 <span class="meta">2026-12-22 观察池 11 只（策略池来源 1 只：SZ301413；复盘报告来源 10 只：SZ301368、SH603926、SH603293、SZ003021、SH603755、SZ301268、SH605118、SH688097、SZ301023、SZ002801）；T+0=入选日（12-22），T+1=买入基准日（12-23），T+5=2026-12-29。</span></p>
-<p><strong>本节本期数据缺失、留空。</strong>程序库无 2026-12-29 当日行情，T+5 收盘与 5 日内最高无法按程序口径计算；不拿 T+4 或公开价格顶替、不硬填。机会统计与逐只表待当日数据补齐后在后续期补记，月度累计本期不续算（沿用上一期公布值：2026-12 月 A 来源累计有效 73 只、平均涨幅 -0.29%，B 来源累计有效 102 只、平均涨幅 -2.55%）。</p>
+<p>机会统计（11 只有效，T+1 开盘价买入假设）：+5%机会 6 只（54.5%） / +10%机会 3 只（27.3%） / +15%机会 2 只（18.2%） / T+5 收盘亏损 8 只（72.7%）。</p>
+<table>
+<tr><th>代码</th><th>T+5涨跌</th><th>5日内最高价</th><th>最高日</th><th>至最高涨跌幅</th></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A603755">SH603755</a></td><td>+8.65%</td><td>34.5</td><td>T+3</td><td>+22.25% 冲高回落</td></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A603926">SH603926</a></td><td>+10.56%</td><td>34.22</td><td>T+3</td><td>+19.32%</td></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A301268">SZ301268</a></td><td>-5.79%</td><td>12.45</td><td>T+1</td><td>+14.43% 冲高回落</td></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A301413">SZ301413</a></td><td>-0.89%</td><td>107.99</td><td>T+2</td><td>+8.46%</td></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A301368">SZ301368</a></td><td>+3.95%</td><td>52.0</td><td>T+2</td><td>+6.45%</td></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A003021">SZ003021</a></td><td>-9.05%</td><td>119.46</td><td>T+2</td><td>+5.62% 冲高回落</td></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A002801">SZ002801</a></td><td>-1.69%</td><td>27.74</td><td>T+2</td><td>+4.36%</td></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A603293">SH603293</a></td><td>-24.54%</td><td>36.8</td><td>T+1</td><td>+3.08% 冲高回落</td></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SZSE%3A301023">SZ301023</a></td><td>-5.35%</td><td>27.93</td><td>T+1</td><td>+2.42%</td></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A688097">SH688097</a></td><td>-0.50%</td><td>55.17</td><td>T+1</td><td>+2.17%</td></tr>
+<tr><td><a href="https://www.tradingview.com/chart/?symbol=SSE%3A605118">SH605118</a></td><td>-14.52%</td><td>29.13</td><td>T+1</td><td>+0.00% 冲高回落</td></tr>
+</table>
 <h3>本期记录</h3>
-<p>本期观察池缺失（表A、表B 均未生成），无新入池。往期记录不删除，空缺如实留存。</p>
+<p>本期观察池 9 只（表A 2 只、表B 7 只）入池记录。往期记录不删除。</p>
 
 <hr>
 <p class="meta">复盘四问：能不能玩、热度在哪里、扩散还是抱团、哪些股票值得进一步研究；外加独立的历史验证模块（回头看）。数据展示，不构成投资建议。</p>
